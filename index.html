@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenLeaf Café | Best Coffee Shop in Lucknow</title>
+    <meta name="description" content="Enjoy handcrafted coffee, fresh bakery items, and a cozy atmosphere at GreenLeaf Café.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">GreenLeaf Café</div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#info">Explore</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p>Fresh Coffee. Fresh Bakes. Every Day.</p>
+            <h1>GreenLeaf Café</h1>
+            <a href="#menu" class="btn btn-accent" style="margin-top: 1rem;">View Our Menu</a>
+        </div>
+    </section>
+
+    <div class="offers-container">
+        <div class="offer-card">
+            <h3>Happy Hour</h3>
+            <p>20% off all coffees between 3 PM and 5 PM.</p>
+        </div>
+        <div class="offer-card">
+            <h3>Student Discount</h3>
+            <p>10% off with a valid student ID.</p>
+        </div>
+    </div>
+
+    <section id="menu">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All Items</button>
+                <button class="filter-btn" data-filter="Coffee">Coffee</button>
+                <button class="filter-btn" data-filter="Bakery">Bakery</button>
+                <button class="filter-btn" data-filter="Snacks">Snacks</button>
+                <button class="filter-btn" data-filter="Dessert">Dessert</button>
+            </div>
+
+            <div class="menu-grid">
+                <div class="menu-item" data-category="Coffee">
+                    <div>
+                        <div class="menu-item-header">
+                            <h3>Cappuccino</h3>
+                            <span class="menu-price">₹180</span>
+                        </div>
+                        <span class="menu-category">Coffee</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="Coffee">
+                    <div>
+                        <div class="menu-item-header">
+                            <h3>Cold Brew</h3>
+                            <span class="menu-price">₹220</span>
+                        </div>
+                        <span class="menu-category">Coffee</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="Bakery">
+                    <div>
+                        <div class="menu-item-header">
+                            <h3>Chocolate Croissant</h3>
+                            <span class="menu-price">₹140</span>
+                        </div>
+                        <span class="menu-category">Bakery</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="Snacks">
+                    <div>
+                        <div class="menu-item-header">
+                            <h3>Veg Sandwich</h3>
+                            <span class="menu-price">₹210</span>
+                        </div>
+                        <span class="menu-category">Snacks</span>
+                    </div>
+                </div>
+                <div class="menu-item out-of-stock" data-category="Dessert">
+                    <div>
+                        <div class="menu-item-header">
+                            <h3>Blueberry Cheesecake</h3>
+                            <span class="menu-price">₹260</span>
+                        </div>
+                        <span class="menu-category">Dessert</span>
+                        <div class="unavailable-badge">Temporarily Unavailable</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section style="background: white; padding: 4rem 0;">
+        <div class="container" style="padding: 0;">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h2>6+</h2>
+                    <p>Years in Business</p>
+                </div>
+                <div class="stat-item">
+                    <h2>320+</h2>
+                    <p>Daily Customers</p>
+                </div>
+                <div class="stat-item">
+                    <h2>14</h2>
+                    <p>Dedicated Staff</p>
+                </div>
+                <div class="stat-item">
+                    <h2>180 kg</h2>
+                    <p>Coffee Beans / Month</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" style="background-color: #F9F9F4;">
+        <div class="container">
+            <h2 class="section-title">Our Space & Crafts</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80" alt="Exterior of GreenLeaf Café">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=600&q=80" alt="Cozy seating area">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80" alt="Latte art served in ceramic mug">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Our Story</h2>
+                    <p>Founded by Priya Sharma, GreenLeaf Café has been a cornerstone of the Lucknow community for over 6 years. We believe in providing a peaceful haven away from the rush of everyday life, complete with artisan specialty coffees and standard-setting baked goods made fresh daily.</p>
+                    <p>Whether you're setting up a remote workstation or meeting close friends, our doors are open to offer premium comfort and top-tier hospitality.</p>
+                </div>
+                <div>
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80" alt="Coffee Brewing Process" style="border-radius: 6px; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                </div>
+            </div>
+
+            <div class="team-section">
+                <h3 style="text-align: center; font-size: 2rem; margin-bottom: 2rem;">Meet Our Team</h3>
+                <div class="team-grid">
+                    <div class="team-card">
+                        <h4>Priya Sharma</h4>
+                        <p>Founder</p>
+                    </div>
+                    <div class="team-card">
+                        <h4>Aman Verma</h4>
+                        <p>Head Barista</p>
+                    </div>
+                    <div class="team-card">
+                        <h4>Neha Singh</h4>
+                        <p>Pastry Chef</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="info">
+        <div class="container">
+            <div class="info-layout">
+                <div>
+                    <div class="info-block">
+                        <h3>Our Services</h3>
+                        <ul class="services-list">
+                            <li>Dine In</li>
+                            <li>Takeaway</li>
+                            <li>Home Delivery</li>
+                            <li>Free WiFi</li>
+                            <li>Outdoor Seating</li>
+                            <li>Card Payments</li>
+                        </ul>
+                    </div>
+                    <div class="info-block" style="margin-top: 3rem;">
+                        <h3>Accepted Payments</h3>
+                        <p style="color: var(--gray); font-size: 0.95rem;">Cash, UPI, Visa, Mastercard, RuPay</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 style="margin-bottom: 1.5rem;">Frequently Asked Questions</h3>
+                    <div class="faq-item">
+                        <div class="faq-question">Do you have vegan options?</div>
+                        <div class="faq-body">Yes, selected beverages and bakery items are vegan.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Is parking available?</div>
+                        <div class="faq-body">Street parking and a nearby paid parking lot are available.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Can I reserve a table?</div>
+                        <div class="faq-body">Yes, reservations are accepted by phone.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Guests Say</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Excellent coffee and a peaceful atmosphere."</p>
+                    <div class="customer-name">Rahul Mehta</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★☆</div>
+                    <p class="review-text">"Fresh pastries and friendly staff."</p>
+                    <div class="customer-name">Sneha Kapoor</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Perfect place to work remotely."</p>
+                    <div class="customer-name">Arjun Patel</div>
+                </div>
+            </div>
+            <p style="text-align: center; margin-top: 3rem; color: var(--secondary);">Rated <strong>4.7 / 5.0</strong> stars based on 582 Google Reviews.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-layout">
+                <div>
+                    <h3 style="margin-bottom: 1rem;">Visit Us Today</h3>
+                    <p style="margin-bottom: 2rem; color: var(--gray);">Drop by our location or reach out via direct messaging links below for prompt bookings, home delivery inquiries, or catering needs.</p>
+                    
+                    <p><strong>Address:</strong> 27 Market Road, Lucknow, Uttar Pradesh, 226001, India</p>
+                    <p style="margin-bottom: 1.5rem; font-size: 0.9rem; color: var(--gray);">Coordinates: 26.8467° N, 80.9462° E</p>
+
+                    <h4 style="margin-bottom: 0.5rem; font-family: var(--font-body); font-weight: 600;">Operating Hours:</h4>
+                    <p>Mon - Thu: 8:00 AM - 9:00 PM</p>
+                    <p>Fri - Sat: 8:00 AM - 10:00 PM</p>
+                    <p>Sun: 9:00 AM - 8:00 PM</p>
+                </div>
+
+                <div>
+                    <h3 style="margin-bottom: 1.5rem;">Instant Actions</h3>
+                    <div class="contact-methods">
+                        <a target="_blank" class="contact-btn btn-whatsapp">
+                            Chat on WhatsApp
+                        </a>
+                        <a class="contact-btn btn-email">
+                            Send Email Inquiries
+                        </a>
+                        <p style="text-align: center; color: var(--gray); font-size: 0.85rem; margin-top: 1rem;">
+                            Direct Line: +91 7983934266
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container" style="padding: 0 0 2rem 0;">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>GreenLeaf Café</h3>
+                    <p>Providing high-tier organic coffee selections and house-made premium confectionery goods to Lucknow residents.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#info">Explore</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Social Handles</h4>
+                    <ul>
+                        <li><a href="#">Instagram (@greenleafcafe)</a></li>
+                        <li><a href="#">Facebook (GreenLeaf Cafe)</a></li>
+                        <li><a href="#">Twitter (@greenleaflucknow)</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GreenLeaf Café. All Rights Reserved.</p>
+                <p>Managed by XYZ</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE JAVASCRIPT APP LOGIC -->
+
+</body>
+<script src="script.js"></script>
+</html>
